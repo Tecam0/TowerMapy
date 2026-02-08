@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --neon-blue: #00f3ff;
+            --neon-purple: #bc13fe;
+            --bg-dark: #050510;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: white;
+            font-family: 'Orbitron', sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background-image:
+                linear-gradient(rgba(0, 243, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 243, 255, 0.05) 1px, transparent 1px);
+            background-size: 50px 50px;
+            perspective: 1000px;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px;
+            background: rgba(0, 0, 0, 0.8);
+            border: 2px solid var(--neon-blue);
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0, 243, 255, 0.3), inset 0 0 20px rgba(0, 243, 255, 0.1);
+            max-width: 600px;
+            width: 90%;
+            position: relative;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: white;
+            text-shadow:
+                0 0 5px var(--neon-blue),
+                0 0 10px var(--neon-blue),
+                0 0 20px var(--neon-blue);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        .redirect-btn {
+            display: inline-block;
+            background: transparent;
+            color: var(--neon-blue);
+            font-size: 1.2rem;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 15px 30px;
+            border: 2px solid var(--neon-blue);
+            border-radius: 5px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 10px rgba(0, 243, 255, 0.2);
+            margin-bottom: 30px;
+            cursor: pointer;
+        }
+
+        .redirect-btn:hover {
+            background: var(--neon-blue);
+            color: var(--bg-dark);
+            box-shadow: 0 0 20px rgba(0, 243, 255, 0.6);
+            transform: scale(1.05);
+        }
+
+        .warning-box {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid var(--neon-purple);
+            background: rgba(188, 19, 254, 0.1);
+            border-radius: 8px;
+            color: #ffccff;
+            font-size: 0.9rem;
+            box-shadow: 0 0 10px rgba(188, 19, 254, 0.2);
+        }
+
+        .warning-title {
+            color: var(--neon-purple);
+            font-weight: bold;
+            margin-bottom: 5px;
+            text-shadow: 0 0 5px var(--neon-purple);
+            display: block;
+        }
+
+        /* Glitch effect maybe? a bit much but nice */
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Nouveau Site</h1>
+        <p>Le jeu a déménagé vers une nouvelle adresse plus performante !</p>
+
+        <a href="https://tower.mands-streaming.fr/" class="redirect-btn">
+            Accéder au nouveau site
+        </a>
+
+        <div class="warning-box">
+            <span class="warning-title">⚠️ ATTENTION</span>
+            Si vous avez perdu votre progression sur le nouveau site,<br>
+            veuillez contacter un administrateur directement.
+        </div>
+    </div>
+
+</body>
+
+</html>
